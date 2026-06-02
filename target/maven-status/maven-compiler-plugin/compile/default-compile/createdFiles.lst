@@ -34,6 +34,7 @@ com\mycompany\frabsarap_clone\Appetizer$4.class
 com\mycompany\frabsarap_clone\viewProfile.class
 com\mycompany\frabsarap_clone\AddOns$5.class
 com\mycompany\frabsarap_clone\FrabSarap_signup$3.class
+com\mycompany\frabsarap_clone\icon\user_home.png
 com\mycompany\frabsarap_clone\Desserts$5.class
 com\mycompany\frabsarap_clone\Snacks$7.class
 com\mycompany\frabsarap_clone\AddOns$4.class
@@ -47,6 +48,7 @@ com\mycompany\frabsarap_clone\FrabSarap_signup$2.class
 com\mycompany\frabsarap_clone\Account$2.class
 com\mycompany\frabsarap_clone\FrabSarap_Home$7.class
 com\mycompany\frabsarap_clone\FrabSarap_signup$15.class
+com\mycompany\frabsarap_clone\icon\user.png
 com\mycompany\frabsarap_clone\Appetizer$5.class
 com\mycompany\frabsarap_clone\Appetizer.class
 com\mycompany\frabsarap_clone\LogOut$2.class
@@ -105,6 +107,7 @@ com\mycompany\frabsarap_clone\Desserts$2.class
 com\mycompany\frabsarap_clone\AddOns$1.class
 com\mycompany\frabsarap_clone\FrabSarap_login$7.class
 com\mycompany\frabsarap_clone\MainDish$1.class
+com\mycompany\frabsarap_clone\viewProfile.form
 com\mycompany\frabsarap_clone\Desserts.class
 com\mycompany\frabsarap_clone\editPersonalInfo.class
 com\mycompany\frabsarap_clone\FrabSarap_signup$ValidationAction.class
